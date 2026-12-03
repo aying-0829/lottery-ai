@@ -155415,11 +155415,24 @@
         9
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155443,11 +155456,24 @@
         5
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155471,11 +155497,24 @@
         8
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 0,
+    "hit_back": 1,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155499,11 +155538,24 @@
         8
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 1,
+    "hit_back": 1,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155527,11 +155579,24 @@
         10
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155555,11 +155620,24 @@
         8
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 0,
+    "hit_back": 1,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155583,11 +155661,24 @@
         12
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155611,11 +155702,24 @@
         10
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155639,11 +155743,24 @@
         12
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 2,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155667,11 +155784,24 @@
         12
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 2,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155695,11 +155825,24 @@
         12
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 0,
+    "hit_back": 1,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155723,11 +155866,24 @@
         9
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155751,11 +155907,24 @@
         7
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155779,11 +155948,24 @@
         10
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 0,
+    "hit_back": 1,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155807,11 +155989,24 @@
         10
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155835,11 +156030,24 @@
         10
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 0,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155863,11 +156071,24 @@
         10
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 0,
+    "hit_back": 1,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "dlt",
@@ -155891,11 +156112,24 @@
         12
       ]
     },
-    "drawn": null,
+    "drawn": {
+      "front": [
+        5,
+        6,
+        8,
+        17,
+        19
+      ],
+      "back": [
+        6,
+        8
+      ]
+    },
     "hit_red": null,
     "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -155919,11 +156153,24 @@
         4
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 1,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -155947,11 +156194,24 @@
         9
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 2,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -155975,11 +156235,24 @@
         4
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 1,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156003,11 +156276,24 @@
         4
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 1,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156031,11 +156317,24 @@
         4
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 0,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156059,11 +156358,24 @@
         4
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 1,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156087,11 +156399,24 @@
         16
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 0,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156115,11 +156440,24 @@
         13
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 0,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156143,11 +156481,24 @@
         5
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 0,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156171,11 +156522,24 @@
         14
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 0,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156199,11 +156563,24 @@
         16
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 0,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156227,11 +156604,24 @@
         4
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 1,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156255,11 +156645,24 @@
         14
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 0,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156283,11 +156686,24 @@
         4
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 1,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156311,11 +156727,24 @@
         11
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 0,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156339,11 +156768,24 @@
         14
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 0,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156367,11 +156809,24 @@
         13
       ]
     },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 1,
+    "hit_blue": 0,
     "hit_front": null,
-    "hit_back": null
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
   },
   {
     "game": "ssq",
@@ -156393,6 +156848,1027 @@
       ],
       "blue": [
         4
+      ]
+    },
+    "drawn": {
+      "red": [
+        2,
+        8,
+        15,
+        16,
+        23,
+        32
+      ],
+      "blue": [
+        3
+      ]
+    },
+    "hit_red": 1,
+    "hit_blue": 0,
+    "hit_front": null,
+    "hit_back": null,
+    "backfilled_at": "2026-12-04T01:25:39.685679+08:00"
+  },
+  {
+    "game": "ssq",
+    "sage_id": "zhugeliang",
+    "sage_name": "诸葛亮",
+    "strategy": "balanced",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        1,
+        7,
+        8,
+        9,
+        20,
+        30
+      ],
+      "blue": [
+        4
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "jiangziya",
+    "sage_name": "姜子牙",
+    "strategy": "cold",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        6,
+        7,
+        8,
+        17,
+        18,
+        27
+      ],
+      "blue": [
+        9
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "gongsunsheng",
+    "sage_name": "公孙胜",
+    "strategy": "hot",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        4,
+        9,
+        13,
+        14,
+        22,
+        30
+      ],
+      "blue": [
+        4
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "chaogai",
+    "sage_name": "晁盖",
+    "strategy": "aggressive",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        2,
+        4,
+        5,
+        9,
+        25,
+        30
+      ],
+      "blue": [
+        4
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "simaqian",
+    "sage_name": "司马迁",
+    "strategy": "analysis",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        4,
+        5,
+        9,
+        20,
+        22,
+        26
+      ],
+      "blue": [
+        13
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "zongzongtang",
+    "sage_name": "左宗棠",
+    "strategy": "aggressive",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        2,
+        4,
+        5,
+        9,
+        13,
+        30
+      ],
+      "blue": [
+        4
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "sushi",
+    "sage_name": "苏轼",
+    "strategy": "random",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        4,
+        10,
+        18,
+        20,
+        22,
+        26
+      ],
+      "blue": [
+        16
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "lvqinghou",
+    "sage_name": "吕轻侯",
+    "strategy": "conservative",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        1,
+        2,
+        5,
+        10,
+        20,
+        25
+      ],
+      "blue": [
+        13
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "zhangfei",
+    "sage_name": "张飞",
+    "strategy": "wild",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        4,
+        9,
+        13,
+        14,
+        22,
+        25
+      ],
+      "blue": [
+        11
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "guofurong",
+    "sage_name": "郭芙蓉",
+    "strategy": "wild",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        1,
+        9,
+        14,
+        18,
+        20,
+        25
+      ],
+      "blue": [
+        14
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "taoyuanming",
+    "sage_name": "陶渊明",
+    "strategy": "random",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        2,
+        4,
+        9,
+        13,
+        22,
+        30
+      ],
+      "blue": [
+        13
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "luobinwang",
+    "sage_name": "骆宾王",
+    "strategy": "balanced",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        1,
+        7,
+        8,
+        9,
+        20,
+        30
+      ],
+      "blue": [
+        4
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "zhangqian",
+    "sage_name": "张骞",
+    "strategy": "explorer",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        5,
+        10,
+        20,
+        24,
+        25,
+        30
+      ],
+      "blue": [
+        14
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "cailun",
+    "sage_name": "蔡伦",
+    "strategy": "innovation",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        1,
+        5,
+        9,
+        13,
+        20,
+        24
+      ],
+      "blue": [
+        14
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "shenkuo",
+    "sage_name": "沈括",
+    "strategy": "science",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        1,
+        4,
+        5,
+        18,
+        20,
+        24
+      ],
+      "blue": [
+        14
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "liubei",
+    "sage_name": "刘备",
+    "strategy": "kind",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        2,
+        10,
+        14,
+        18,
+        20,
+        26
+      ],
+      "blue": [
+        13
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "guanyu",
+    "sage_name": "关羽",
+    "strategy": "loyal",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        5,
+        18,
+        20,
+        22,
+        24,
+        30
+      ],
+      "blue": [
+        16
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "ssq",
+    "sage_id": "huajing",
+    "sage_name": "花荣",
+    "strategy": "precision",
+    "target_period": "2026140",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:24:35.733812+08:00",
+    "method": "live",
+    "recommend": {
+      "red": [
+        2,
+        4,
+        9,
+        13,
+        14,
+        25
+      ],
+      "blue": [
+        14
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "zhugeliang",
+    "sage_name": "诸葛亮",
+    "strategy": "balanced",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        11,
+        12,
+        14,
+        29,
+        34
+      ],
+      "back": [
+        2,
+        9
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "jiangziya",
+    "sage_name": "姜子牙",
+    "strategy": "cold",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        5,
+        22,
+        24,
+        34,
+        35
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "gongsunsheng",
+    "sage_name": "公孙胜",
+    "strategy": "hot",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        11,
+        25,
+        26,
+        29,
+        32
+      ],
+      "back": [
+        2,
+        8
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "chaogai",
+    "sage_name": "晁盖",
+    "strategy": "aggressive",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        11,
+        19,
+        26,
+        29
+      ],
+      "back": [
+        2,
+        8
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "simaqian",
+    "sage_name": "司马迁",
+    "strategy": "analysis",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        3,
+        6,
+        10,
+        17,
+        26
+      ],
+      "back": [
+        7,
+        10
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "zongzongtang",
+    "sage_name": "左宗棠",
+    "strategy": "aggressive",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        3,
+        11,
+        26,
+        29,
+        32
+      ],
+      "back": [
+        2,
+        8
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "sushi",
+    "sage_name": "苏轼",
+    "strategy": "random",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        3,
+        12,
+        14,
+        19,
+        33
+      ],
+      "back": [
+        7,
+        8
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "lvqinghou",
+    "sage_name": "吕轻侯",
+    "strategy": "conservative",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        10,
+        14,
+        17,
+        19
+      ],
+      "back": [
+        9,
+        10
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "zhangfei",
+    "sage_name": "张飞",
+    "strategy": "wild",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        10,
+        11,
+        26,
+        32
+      ],
+      "back": [
+        2,
+        12
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "guofurong",
+    "sage_name": "郭芙蓉",
+    "strategy": "wild",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        11,
+        12,
+        14,
+        32,
+        33
+      ],
+      "back": [
+        2,
+        7
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "taoyuanming",
+    "sage_name": "陶渊明",
+    "strategy": "random",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        11,
+        14,
+        17,
+        33
+      ],
+      "back": [
+        8,
+        12
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "luobinwang",
+    "sage_name": "骆宾王",
+    "strategy": "balanced",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        11,
+        12,
+        14,
+        29,
+        34
+      ],
+      "back": [
+        2,
+        9
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "zhangqian",
+    "sage_name": "张骞",
+    "strategy": "explorer",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        10,
+        12,
+        25,
+        33
+      ],
+      "back": [
+        8,
+        9
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "cailun",
+    "sage_name": "蔡伦",
+    "strategy": "innovation",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        3,
+        6,
+        19,
+        29
+      ],
+      "back": [
+        10,
+        12
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "shenkuo",
+    "sage_name": "沈括",
+    "strategy": "science",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        12,
+        14,
+        17,
+        26,
+        29
+      ],
+      "back": [
+        2,
+        10
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "liubei",
+    "sage_name": "刘备",
+    "strategy": "kind",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        10,
+        12,
+        19,
+        29,
+        32
+      ],
+      "back": [
+        2,
+        7
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "guanyu",
+    "sage_name": "关羽",
+    "strategy": "loyal",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        3,
+        17,
+        25,
+        29,
+        33
+      ],
+      "back": [
+        9,
+        12
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "huajing",
+    "sage_name": "花荣",
+    "strategy": "precision",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        10,
+        17,
+        19,
+        26,
+        33
+      ],
+      "back": [
+        8,
+        10
       ]
     },
     "drawn": null,
