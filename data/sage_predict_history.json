@@ -157395,6 +157395,744 @@
         9
       ]
     },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "jiangziya",
+    "sage_name": "姜子牙",
+    "strategy": "cold",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        5,
+        22,
+        24,
+        34,
+        35
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 0,
+    "hit_back": 2,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "gongsunsheng",
+    "sage_name": "公孙胜",
+    "strategy": "hot",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        11,
+        25,
+        26,
+        29,
+        32
+      ],
+      "back": [
+        2,
+        8
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 2,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "chaogai",
+    "sage_name": "晁盖",
+    "strategy": "aggressive",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        11,
+        19,
+        26,
+        29
+      ],
+      "back": [
+        2,
+        8
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "simaqian",
+    "sage_name": "司马迁",
+    "strategy": "analysis",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        3,
+        6,
+        10,
+        17,
+        26
+      ],
+      "back": [
+        7,
+        10
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 2,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "zongzongtang",
+    "sage_name": "左宗棠",
+    "strategy": "aggressive",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        3,
+        11,
+        26,
+        29,
+        32
+      ],
+      "back": [
+        2,
+        8
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 3,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "sushi",
+    "sage_name": "苏轼",
+    "strategy": "random",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        3,
+        12,
+        14,
+        19,
+        33
+      ],
+      "back": [
+        7,
+        8
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "lvqinghou",
+    "sage_name": "吕轻侯",
+    "strategy": "conservative",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        10,
+        14,
+        17,
+        19
+      ],
+      "back": [
+        9,
+        10
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "zhangfei",
+    "sage_name": "张飞",
+    "strategy": "wild",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        10,
+        11,
+        26,
+        32
+      ],
+      "back": [
+        2,
+        12
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "guofurong",
+    "sage_name": "郭芙蓉",
+    "strategy": "wild",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        11,
+        12,
+        14,
+        32,
+        33
+      ],
+      "back": [
+        2,
+        7
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "taoyuanming",
+    "sage_name": "陶渊明",
+    "strategy": "random",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        11,
+        14,
+        17,
+        33
+      ],
+      "back": [
+        8,
+        12
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "luobinwang",
+    "sage_name": "骆宾王",
+    "strategy": "balanced",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        11,
+        12,
+        14,
+        29,
+        34
+      ],
+      "back": [
+        2,
+        9
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "zhangqian",
+    "sage_name": "张骞",
+    "strategy": "explorer",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        10,
+        12,
+        25,
+        33
+      ],
+      "back": [
+        8,
+        9
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 0,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "cailun",
+    "sage_name": "蔡伦",
+    "strategy": "innovation",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        3,
+        6,
+        19,
+        29
+      ],
+      "back": [
+        10,
+        12
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 2,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "shenkuo",
+    "sage_name": "沈括",
+    "strategy": "science",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        12,
+        14,
+        17,
+        26,
+        29
+      ],
+      "back": [
+        2,
+        10
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 2,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "liubei",
+    "sage_name": "刘备",
+    "strategy": "kind",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        10,
+        12,
+        19,
+        29,
+        32
+      ],
+      "back": [
+        2,
+        7
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 2,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "guanyu",
+    "sage_name": "关羽",
+    "strategy": "loyal",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        3,
+        17,
+        25,
+        29,
+        33
+      ],
+      "back": [
+        9,
+        12
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 3,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "huajing",
+    "sage_name": "花荣",
+    "strategy": "precision",
+    "target_period": "26139",
+    "generated_at": "2026-12-04T01:25:39.685679+08:00",
+    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        10,
+        17,
+        19,
+        26,
+        33
+      ],
+      "back": [
+        8,
+        10
+      ]
+    },
+    "drawn": {
+      "front": [
+        3,
+        13,
+        17,
+        29,
+        32
+      ],
+      "back": [
+        4,
+        5
+      ]
+    },
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": 1,
+    "hit_back": 0,
+    "backfilled_at": "2026-12-06T06:27:38.022005+08:00"
+  },
+  {
+    "game": "dlt",
+    "sage_id": "zhugeliang",
+    "sage_name": "诸葛亮",
+    "strategy": "balanced",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        6,
+        11,
+        14,
+        22,
+        29
+      ],
+      "back": [
+        2,
+        10
+      ]
+    },
     "drawn": null,
     "hit_red": null,
     "hit_blue": null,
@@ -157406,9 +158144,9 @@
     "sage_id": "jiangziya",
     "sage_name": "姜子牙",
     "strategy": "cold",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
     "method": "live",
     "recommend": {
       "front": [
@@ -157434,213 +158172,17 @@
     "sage_id": "gongsunsheng",
     "sage_name": "公孙胜",
     "strategy": "hot",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
     "method": "live",
     "recommend": {
       "front": [
-        11,
-        25,
-        26,
-        29,
-        32
-      ],
-      "back": [
-        2,
-        8
-      ]
-    },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
-  },
-  {
-    "game": "dlt",
-    "sage_id": "chaogai",
-    "sage_name": "晁盖",
-    "strategy": "aggressive",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
-    "method": "live",
-    "recommend": {
-      "front": [
-        2,
         11,
         19,
         26,
-        29
-      ],
-      "back": [
-        2,
-        8
-      ]
-    },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
-  },
-  {
-    "game": "dlt",
-    "sage_id": "simaqian",
-    "sage_name": "司马迁",
-    "strategy": "analysis",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
-    "method": "live",
-    "recommend": {
-      "front": [
-        3,
-        6,
-        10,
-        17,
-        26
-      ],
-      "back": [
-        7,
-        10
-      ]
-    },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
-  },
-  {
-    "game": "dlt",
-    "sage_id": "zongzongtang",
-    "sage_name": "左宗棠",
-    "strategy": "aggressive",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
-    "method": "live",
-    "recommend": {
-      "front": [
-        3,
-        11,
-        26,
         29,
         32
-      ],
-      "back": [
-        2,
-        8
-      ]
-    },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
-  },
-  {
-    "game": "dlt",
-    "sage_id": "sushi",
-    "sage_name": "苏轼",
-    "strategy": "random",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
-    "method": "live",
-    "recommend": {
-      "front": [
-        3,
-        12,
-        14,
-        19,
-        33
-      ],
-      "back": [
-        7,
-        8
-      ]
-    },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
-  },
-  {
-    "game": "dlt",
-    "sage_id": "lvqinghou",
-    "sage_name": "吕轻侯",
-    "strategy": "conservative",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
-    "method": "live",
-    "recommend": {
-      "front": [
-        2,
-        10,
-        14,
-        17,
-        19
-      ],
-      "back": [
-        9,
-        10
-      ]
-    },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
-  },
-  {
-    "game": "dlt",
-    "sage_id": "zhangfei",
-    "sage_name": "张飞",
-    "strategy": "wild",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
-    "method": "live",
-    "recommend": {
-      "front": [
-        2,
-        10,
-        11,
-        26,
-        32
-      ],
-      "back": [
-        2,
-        12
-      ]
-    },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
-  },
-  {
-    "game": "dlt",
-    "sage_id": "guofurong",
-    "sage_name": "郭芙蓉",
-    "strategy": "wild",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
-    "method": "live",
-    "recommend": {
-      "front": [
-        11,
-        12,
-        14,
-        32,
-        33
       ],
       "back": [
         2,
@@ -157655,20 +158197,272 @@
   },
   {
     "game": "dlt",
-    "sage_id": "taoyuanming",
-    "sage_name": "陶渊明",
-    "strategy": "random",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "sage_id": "chaogai",
+    "sage_name": "晁盖",
+    "strategy": "aggressive",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        11,
+        25,
+        26,
+        29,
+        32
+      ],
+      "back": [
+        2,
+        7
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "simaqian",
+    "sage_name": "司马迁",
+    "strategy": "analysis",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        3,
+        12,
+        19,
+        32
+      ],
+      "back": [
+        7,
+        8
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "zongzongtang",
+    "sage_name": "左宗棠",
+    "strategy": "aggressive",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
     "method": "live",
     "recommend": {
       "front": [
         2,
         11,
+        25,
+        29,
+        32
+      ],
+      "back": [
+        2,
+        7
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "sushi",
+    "sage_name": "苏轼",
+    "strategy": "random",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        12,
         14,
+        19,
+        26
+      ],
+      "back": [
+        2,
+        7
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "lvqinghou",
+    "sage_name": "吕轻侯",
+    "strategy": "conservative",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        2,
+        3,
+        10,
+        14,
+        17
+      ],
+      "back": [
+        8,
+        10
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "zhangfei",
+    "sage_name": "张飞",
+    "strategy": "wild",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        1,
+        2,
+        6,
+        11,
+        17
+      ],
+      "back": [
+        2,
+        8
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "guofurong",
+    "sage_name": "郭芙蓉",
+    "strategy": "wild",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        1,
+        6,
+        11,
+        19,
+        29
+      ],
+      "back": [
+        8,
+        9
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "taoyuanming",
+    "sage_name": "陶渊明",
+    "strategy": "random",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        10,
         17,
+        25,
+        32,
         33
+      ],
+      "back": [
+        7,
+        9
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "luobinwang",
+    "sage_name": "骆宾王",
+    "strategy": "balanced",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        6,
+        11,
+        14,
+        22,
+        29
+      ],
+      "back": [
+        2,
+        10
+      ]
+    },
+    "drawn": null,
+    "hit_red": null,
+    "hit_blue": null,
+    "hit_front": null,
+    "hit_back": null
+  },
+  {
+    "game": "dlt",
+    "sage_id": "zhangqian",
+    "sage_name": "张骞",
+    "strategy": "explorer",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
+    "method": "live",
+    "recommend": {
+      "front": [
+        1,
+        11,
+        12,
+        14,
+        25
       ],
       "back": [
         8,
@@ -157683,76 +158477,20 @@
   },
   {
     "game": "dlt",
-    "sage_id": "luobinwang",
-    "sage_name": "骆宾王",
-    "strategy": "balanced",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
-    "method": "live",
-    "recommend": {
-      "front": [
-        11,
-        12,
-        14,
-        29,
-        34
-      ],
-      "back": [
-        2,
-        9
-      ]
-    },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
-  },
-  {
-    "game": "dlt",
-    "sage_id": "zhangqian",
-    "sage_name": "张骞",
-    "strategy": "explorer",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
-    "method": "live",
-    "recommend": {
-      "front": [
-        2,
-        10,
-        12,
-        25,
-        33
-      ],
-      "back": [
-        8,
-        9
-      ]
-    },
-    "drawn": null,
-    "hit_red": null,
-    "hit_blue": null,
-    "hit_front": null,
-    "hit_back": null
-  },
-  {
-    "game": "dlt",
     "sage_id": "cailun",
     "sage_name": "蔡伦",
     "strategy": "innovation",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
     "method": "live",
     "recommend": {
       "front": [
-        2,
-        3,
-        6,
-        19,
-        29
+        10,
+        12,
+        14,
+        29,
+        33
       ],
       "back": [
         10,
@@ -157770,20 +158508,20 @@
     "sage_id": "shenkuo",
     "sage_name": "沈括",
     "strategy": "science",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
     "method": "live",
     "recommend": {
       "front": [
         12,
-        14,
         17,
-        26,
-        29
+        25,
+        29,
+        33
       ],
       "back": [
-        2,
+        8,
         10
       ]
     },
@@ -157798,21 +158536,21 @@
     "sage_id": "liubei",
     "sage_name": "刘备",
     "strategy": "kind",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
     "method": "live",
     "recommend": {
       "front": [
-        10,
-        12,
+        2,
+        14,
+        17,
         19,
-        29,
         32
       ],
       "back": [
-        2,
-        7
+        8,
+        12
       ]
     },
     "drawn": null,
@@ -157826,21 +158564,21 @@
     "sage_id": "guanyu",
     "sage_name": "关羽",
     "strategy": "loyal",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
     "method": "live",
     "recommend": {
       "front": [
-        3,
-        17,
-        25,
-        29,
-        33
+        2,
+        11,
+        12,
+        19,
+        25
       ],
       "back": [
-        9,
-        12
+        7,
+        10
       ]
     },
     "drawn": null,
@@ -157854,21 +158592,21 @@
     "sage_id": "huajing",
     "sage_name": "花荣",
     "strategy": "precision",
-    "target_period": "26139",
-    "generated_at": "2026-12-04T01:25:39.685679+08:00",
-    "model_generated_at": "2026-12-04T01:25:34.689889+08:00",
+    "target_period": "26140",
+    "generated_at": "2026-12-06T06:27:38.022005+08:00",
+    "model_generated_at": "2026-12-06T06:27:32.932997+08:00",
     "method": "live",
     "recommend": {
       "front": [
         10,
+        11,
         17,
-        19,
-        26,
-        33
+        25,
+        26
       ],
       "back": [
-        8,
-        10
+        7,
+        9
       ]
     },
     "drawn": null,
