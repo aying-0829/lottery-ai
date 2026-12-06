@@ -1,24 +1,24 @@
 {
-  "generated_at": "2026-12-06T06:27:38.711778+08:00",
+  "generated_at": "2026-12-07T06:27:35.769155+08:00",
   "games": [
     {
       "game": "ssq",
       "theoretical_win_rate": 0.0675,
-      "n_total_evaluated": 1926,
+      "n_total_evaluated": 1944,
       "sages": [
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 255,
-          "win_rate": 0.0935,
+          "win_rate": 0.0926,
           "win_rate_ci": [
-            0.0516,
-            0.1635
+            0.0511,
+            0.1621
           ],
           "win_count": 10,
-          "avg_hit_red": 1.112,
-          "avg_hit_blue": 0.084,
+          "avg_hit_red": 1.102,
+          "avg_hit_blue": 0.083,
           "max_streak": 1,
           "current_streak": 0,
           "theoretical_win_rate": 0.0675,
@@ -28,18 +28,18 @@
           "strategy": "analysis"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 70,
-          "win_rate": 0.1028,
+          "win_rate": 0.1019,
           "win_rate_ci": [
-            0.0584,
-            0.1748
+            0.0578,
+            0.1732
           ],
           "win_count": 11,
-          "avg_hit_red": 1.131,
-          "avg_hit_blue": 0.103,
+          "avg_hit_red": 1.12,
+          "avg_hit_blue": 0.102,
           "max_streak": 2,
           "current_streak": 0,
           "theoretical_win_rate": 0.0675,
@@ -49,18 +49,18 @@
           "strategy": "precision"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 60,
-          "win_rate": 0.0841,
+          "win_rate": 0.0833,
           "win_rate_ci": [
-            0.0449,
-            0.1522
+            0.0445,
+            0.1508
           ],
           "win_count": 9,
-          "avg_hit_red": 1.224,
-          "avg_hit_blue": 0.075,
+          "avg_hit_red": 1.231,
+          "avg_hit_blue": 0.074,
           "max_streak": 1,
           "current_streak": 0,
           "theoretical_win_rate": 0.0675,
@@ -70,17 +70,17 @@
           "strategy": "random"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 55,
-          "win_rate": 0.0935,
+          "win_rate": 0.0926,
           "win_rate_ci": [
-            0.0516,
-            0.1635
+            0.0511,
+            0.1621
           ],
           "win_count": 10,
-          "avg_hit_red": 1.234,
+          "avg_hit_red": 1.241,
           "avg_hit_blue": 0.093,
           "max_streak": 1,
           "current_streak": 0,
@@ -91,17 +91,17 @@
           "strategy": "conservative"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 55,
-          "win_rate": 0.0935,
+          "win_rate": 0.0926,
           "win_rate_ci": [
-            0.0516,
-            0.1635
+            0.0511,
+            0.1621
           ],
           "win_count": 10,
-          "avg_hit_red": 0.991,
+          "avg_hit_red": 1.0,
           "avg_hit_blue": 0.093,
           "max_streak": 2,
           "current_streak": 0,
@@ -112,17 +112,17 @@
           "strategy": "wild"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 55,
-          "win_rate": 0.0935,
+          "win_rate": 0.0926,
           "win_rate_ci": [
-            0.0516,
-            0.1635
+            0.0511,
+            0.1621
           ],
           "win_count": 10,
-          "avg_hit_red": 1.168,
+          "avg_hit_red": 1.167,
           "avg_hit_blue": 0.093,
           "max_streak": 2,
           "current_streak": 0,
@@ -133,18 +133,18 @@
           "strategy": "loyal"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 50,
-          "win_rate": 0.0841,
+          "win_rate": 0.0833,
           "win_rate_ci": [
-            0.0449,
-            0.1522
+            0.0445,
+            0.1508
           ],
           "win_count": 9,
-          "avg_hit_red": 1.112,
-          "avg_hit_blue": 0.075,
+          "avg_hit_red": 1.102,
+          "avg_hit_blue": 0.074,
           "max_streak": 2,
           "current_streak": 0,
           "theoretical_win_rate": 0.0675,
@@ -154,17 +154,17 @@
           "strategy": "wild"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 45,
-          "win_rate": 0.0748,
+          "win_rate": 0.0741,
           "win_rate_ci": [
-            0.0384,
-            0.1406
+            0.038,
+            0.1394
           ],
           "win_count": 8,
-          "avg_hit_red": 1.262,
+          "avg_hit_red": 1.269,
           "avg_hit_blue": 0.065,
           "max_streak": 2,
           "current_streak": 0,
@@ -175,17 +175,17 @@
           "strategy": "kind"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 40,
-          "win_rate": 0.0561,
+          "win_rate": 0.0556,
           "win_rate_ci": [
-            0.026,
-            0.117
+            0.0257,
+            0.1159
           ],
           "win_count": 6,
-          "avg_hit_red": 1.262,
+          "avg_hit_red": 1.25,
           "avg_hit_blue": 0.037,
           "max_streak": 2,
           "current_streak": 0,
@@ -196,18 +196,18 @@
           "strategy": "aggressive"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 35,
-          "win_rate": 0.0561,
+          "win_rate": 0.0556,
           "win_rate_ci": [
-            0.026,
-            0.117
+            0.0257,
+            0.1159
           ],
           "win_count": 6,
-          "avg_hit_red": 1.112,
-          "avg_hit_blue": 0.047,
+          "avg_hit_red": 1.102,
+          "avg_hit_blue": 0.046,
           "max_streak": 1,
           "current_streak": 0,
           "theoretical_win_rate": 0.0675,
@@ -217,17 +217,17 @@
           "strategy": "random"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 30,
-          "win_rate": 0.0467,
+          "win_rate": 0.0463,
           "win_rate_ci": [
-            0.0201,
-            0.1048
+            0.0199,
+            0.1038
           ],
           "win_count": 5,
-          "avg_hit_red": 1.168,
+          "avg_hit_red": 1.176,
           "avg_hit_blue": 0.037,
           "max_streak": 2,
           "current_streak": 0,
@@ -238,17 +238,17 @@
           "strategy": "balanced"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 30,
-          "win_rate": 0.0467,
+          "win_rate": 0.0463,
           "win_rate_ci": [
-            0.0201,
-            0.1048
+            0.0199,
+            0.1038
           ],
           "win_count": 5,
-          "avg_hit_red": 1.206,
+          "avg_hit_red": 1.194,
           "avg_hit_blue": 0.037,
           "max_streak": 2,
           "current_streak": 0,
@@ -259,17 +259,17 @@
           "strategy": "hot"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 30,
-          "win_rate": 0.0467,
+          "win_rate": 0.0463,
           "win_rate_ci": [
-            0.0201,
-            0.1048
+            0.0199,
+            0.1038
           ],
           "win_count": 5,
-          "avg_hit_red": 1.168,
+          "avg_hit_red": 1.157,
           "avg_hit_blue": 0.037,
           "max_streak": 2,
           "current_streak": 0,
@@ -280,17 +280,17 @@
           "strategy": "aggressive"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 30,
-          "win_rate": 0.0467,
+          "win_rate": 0.0463,
           "win_rate_ci": [
-            0.0201,
-            0.1048
+            0.0199,
+            0.1038
           ],
           "win_count": 5,
-          "avg_hit_red": 1.168,
+          "avg_hit_red": 1.176,
           "avg_hit_blue": 0.037,
           "max_streak": 2,
           "current_streak": 0,
@@ -301,18 +301,18 @@
           "strategy": "balanced"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 30,
-          "win_rate": 0.0467,
+          "win_rate": 0.0463,
           "win_rate_ci": [
-            0.0201,
-            0.1048
+            0.0199,
+            0.1038
           ],
           "win_count": 5,
-          "avg_hit_red": 1.196,
-          "avg_hit_blue": 0.047,
+          "avg_hit_red": 1.204,
+          "avg_hit_blue": 0.046,
           "max_streak": 1,
           "current_streak": 0,
           "theoretical_win_rate": 0.0675,
@@ -322,14 +322,14 @@
           "strategy": "science"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 25,
-          "win_rate": 0.0374,
+          "win_rate": 0.037,
           "win_rate_ci": [
-            0.0146,
-            0.0922
+            0.0145,
+            0.0914
           ],
           "win_count": 4,
           "avg_hit_red": 1.019,
@@ -343,18 +343,18 @@
           "strategy": "explorer"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 25,
-          "win_rate": 0.0467,
+          "win_rate": 0.0463,
           "win_rate_ci": [
-            0.0201,
-            0.1048
+            0.0199,
+            0.1038
           ],
           "win_count": 5,
-          "avg_hit_red": 1.075,
-          "avg_hit_blue": 0.047,
+          "avg_hit_red": 1.074,
+          "avg_hit_blue": 0.046,
           "max_streak": 2,
           "current_streak": 0,
           "theoretical_win_rate": 0.0675,
@@ -364,17 +364,17 @@
           "strategy": "innovation"
         },
         {
-          "n_evaluated": 107,
-          "live_count": 57,
+          "n_evaluated": 108,
+          "live_count": 58,
           "backfill_count": 50,
           "total_prize": 20,
-          "win_rate": 0.0374,
+          "win_rate": 0.037,
           "win_rate_ci": [
-            0.0146,
-            0.0922
+            0.0145,
+            0.0914
           ],
           "win_count": 4,
-          "avg_hit_red": 0.981,
+          "avg_hit_red": 1.0,
           "avg_hit_blue": 0.037,
           "max_streak": 1,
           "current_streak": 0,
