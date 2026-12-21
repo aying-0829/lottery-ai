@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T03:28:41.098338+08:00",
+  "generated_at": "2026-12-22T06:43:38.150017+08:00",
   "games": [
     {
       "game": "ssq",
@@ -389,20 +389,20 @@
     {
       "game": "dlt",
       "theoretical_win_rate": 0.02,
-      "n_total_evaluated": 2070,
+      "n_total_evaluated": 2088,
       "sages": [
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 390,
-          "win_rate": 0.0609,
+          "win_rate": 0.0603,
           "win_rate_ci": [
-            0.0298,
-            0.1203
+            0.0295,
+            0.1193
           ],
           "win_count": 7,
-          "avg_hit_red": 0.852,
+          "avg_hit_red": 0.853,
           "avg_hit_blue": 0,
           "max_streak": 1,
           "current_streak": 0,
@@ -413,20 +413,20 @@
           "strategy": "explorer"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 360,
-          "win_rate": 0.0435,
+          "win_rate": 0.0431,
           "win_rate_ci": [
-            0.0187,
-            0.0978
+            0.0185,
+            0.0969
           ],
           "win_count": 5,
-          "avg_hit_red": 0.765,
+          "avg_hit_red": 0.759,
           "avg_hit_blue": 0,
           "max_streak": 1,
-          "current_streak": 1,
+          "current_streak": 0,
           "theoretical_win_rate": 0.02,
           "verdict": "与随机无显著差异",
           "id": "guofurong",
@@ -434,17 +434,17 @@
           "strategy": "wild"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 215,
-          "win_rate": 0.0174,
+          "win_rate": 0.0172,
           "win_rate_ci": [
-            0.0048,
-            0.0612
+            0.0047,
+            0.0607
           ],
           "win_count": 2,
-          "avg_hit_red": 0.8,
+          "avg_hit_red": 0.802,
           "avg_hit_blue": 0,
           "max_streak": 1,
           "current_streak": 0,
@@ -455,17 +455,17 @@
           "strategy": "conservative"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 90,
-          "win_rate": 0.0522,
+          "win_rate": 0.0517,
           "win_rate_ci": [
-            0.0241,
-            0.1092
+            0.0239,
+            0.1083
           ],
           "win_count": 6,
-          "avg_hit_red": 0.852,
+          "avg_hit_red": 0.853,
           "avg_hit_blue": 0,
           "max_streak": 1,
           "current_streak": 0,
@@ -476,17 +476,17 @@
           "strategy": "science"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 60,
-          "win_rate": 0.0348,
+          "win_rate": 0.0345,
           "win_rate_ci": [
-            0.0136,
-            0.086
+            0.0135,
+            0.0853
           ],
           "win_count": 4,
-          "avg_hit_red": 0.748,
+          "avg_hit_red": 0.741,
           "avg_hit_blue": 0,
           "max_streak": 1,
           "current_streak": 0,
@@ -497,17 +497,17 @@
           "strategy": "random"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 60,
-          "win_rate": 0.0348,
+          "win_rate": 0.0345,
           "win_rate_ci": [
-            0.0136,
-            0.086
+            0.0135,
+            0.0853
           ],
           "win_count": 4,
-          "avg_hit_red": 0.87,
+          "avg_hit_red": 0.879,
           "avg_hit_blue": 0,
           "max_streak": 2,
           "current_streak": 0,
@@ -518,17 +518,38 @@
           "strategy": "random"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
+          "backfill_count": 50,
+          "total_prize": 60,
+          "win_rate": 0.0345,
+          "win_rate_ci": [
+            0.0135,
+            0.0853
+          ],
+          "win_count": 4,
+          "avg_hit_red": 0.733,
+          "avg_hit_blue": 0,
+          "max_streak": 1,
+          "current_streak": 1,
+          "theoretical_win_rate": 0.02,
+          "verdict": "与随机无显著差异",
+          "id": "cailun",
+          "name": "蔡伦",
+          "strategy": "innovation"
+        },
+        {
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 45,
-          "win_rate": 0.0261,
+          "win_rate": 0.0259,
           "win_rate_ci": [
-            0.0089,
-            0.0739
+            0.0088,
+            0.0733
           ],
           "win_count": 3,
-          "avg_hit_red": 0.6,
+          "avg_hit_red": 0.595,
           "avg_hit_blue": 0,
           "max_streak": 1,
           "current_streak": 0,
@@ -539,17 +560,17 @@
           "strategy": "cold"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 45,
-          "win_rate": 0.0261,
+          "win_rate": 0.0259,
           "win_rate_ci": [
-            0.0089,
-            0.0739
+            0.0088,
+            0.0733
           ],
           "win_count": 3,
-          "avg_hit_red": 0.904,
+          "avg_hit_red": 0.914,
           "avg_hit_blue": 0,
           "max_streak": 1,
           "current_streak": 0,
@@ -560,38 +581,17 @@
           "strategy": "analysis"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
-          "backfill_count": 50,
-          "total_prize": 45,
-          "win_rate": 0.0261,
-          "win_rate_ci": [
-            0.0089,
-            0.0739
-          ],
-          "win_count": 3,
-          "avg_hit_red": 0.739,
-          "avg_hit_blue": 0,
-          "max_streak": 1,
-          "current_streak": 0,
-          "theoretical_win_rate": 0.02,
-          "verdict": "与随机无显著差异",
-          "id": "cailun",
-          "name": "蔡伦",
-          "strategy": "innovation"
-        },
-        {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 30,
-          "win_rate": 0.0174,
+          "win_rate": 0.0172,
           "win_rate_ci": [
-            0.0048,
-            0.0612
+            0.0047,
+            0.0607
           ],
           "win_count": 2,
-          "avg_hit_red": 0.748,
+          "avg_hit_red": 0.75,
           "avg_hit_blue": 0,
           "max_streak": 1,
           "current_streak": 0,
@@ -602,17 +602,17 @@
           "strategy": "balanced"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 30,
-          "win_rate": 0.0174,
+          "win_rate": 0.0172,
           "win_rate_ci": [
-            0.0048,
-            0.0612
+            0.0047,
+            0.0607
           ],
           "win_count": 2,
-          "avg_hit_red": 0.809,
+          "avg_hit_red": 0.819,
           "avg_hit_blue": 0,
           "max_streak": 1,
           "current_streak": 0,
@@ -623,17 +623,17 @@
           "strategy": "hot"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 30,
-          "win_rate": 0.0174,
+          "win_rate": 0.0172,
           "win_rate_ci": [
-            0.0048,
-            0.0612
+            0.0047,
+            0.0607
           ],
           "win_count": 2,
-          "avg_hit_red": 0.861,
+          "avg_hit_red": 0.871,
           "avg_hit_blue": 0,
           "max_streak": 1,
           "current_streak": 0,
@@ -644,17 +644,17 @@
           "strategy": "aggressive"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 30,
-          "win_rate": 0.0174,
+          "win_rate": 0.0172,
           "win_rate_ci": [
-            0.0048,
-            0.0612
+            0.0047,
+            0.0607
           ],
           "win_count": 2,
-          "avg_hit_red": 0.878,
+          "avg_hit_red": 0.888,
           "avg_hit_blue": 0,
           "max_streak": 1,
           "current_streak": 0,
@@ -665,17 +665,17 @@
           "strategy": "aggressive"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 30,
-          "win_rate": 0.0174,
+          "win_rate": 0.0172,
           "win_rate_ci": [
-            0.0048,
-            0.0612
+            0.0047,
+            0.0607
           ],
           "win_count": 2,
-          "avg_hit_red": 0.748,
+          "avg_hit_red": 0.75,
           "avg_hit_blue": 0,
           "max_streak": 1,
           "current_streak": 0,
@@ -686,17 +686,17 @@
           "strategy": "balanced"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 30,
-          "win_rate": 0.0174,
+          "win_rate": 0.0172,
           "win_rate_ci": [
-            0.0048,
-            0.0612
+            0.0047,
+            0.0607
           ],
           "win_count": 2,
-          "avg_hit_red": 0.791,
+          "avg_hit_red": 0.784,
           "avg_hit_blue": 0,
           "max_streak": 1,
           "current_streak": 0,
@@ -707,17 +707,17 @@
           "strategy": "loyal"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 30,
-          "win_rate": 0.0174,
+          "win_rate": 0.0172,
           "win_rate_ci": [
-            0.0048,
-            0.0612
+            0.0047,
+            0.0607
           ],
           "win_count": 2,
-          "avg_hit_red": 0.757,
+          "avg_hit_red": 0.75,
           "avg_hit_blue": 0,
           "max_streak": 1,
           "current_streak": 0,
@@ -728,20 +728,20 @@
           "strategy": "precision"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 15,
-          "win_rate": 0.0087,
+          "win_rate": 0.0086,
           "win_rate_ci": [
             0.0015,
-            0.0476
+            0.0472
           ],
           "win_count": 1,
-          "avg_hit_red": 0.757,
+          "avg_hit_red": 0.759,
           "avg_hit_blue": 0,
           "max_streak": 1,
-          "current_streak": 1,
+          "current_streak": 0,
           "theoretical_win_rate": 0.02,
           "verdict": "与随机无显著差异",
           "id": "zhangfei",
@@ -749,17 +749,17 @@
           "strategy": "wild"
         },
         {
-          "n_evaluated": 115,
-          "live_count": 65,
+          "n_evaluated": 116,
+          "live_count": 66,
           "backfill_count": 50,
           "total_prize": 0,
           "win_rate": 0.0,
           "win_rate_ci": [
             0.0,
-            0.0323
+            0.0321
           ],
           "win_count": 0,
-          "avg_hit_red": 0.765,
+          "avg_hit_red": 0.759,
           "avg_hit_blue": 0,
           "max_streak": 0,
           "current_streak": 0,
